@@ -1,0 +1,94 @@
+Analyse der CSV-Datei "dm_daten_aufbereitet.csv"
+
+[1] Überblick über die Datenstruktur
+Die CSV-Datei enthält detaillierte Verkaufs- und Bestandsdaten für 12 verschiedene Balea Duschprodukte. Die Daten umfassen den Zeitraum vom 1. Januar 2023 bis 4. Mai 2025 (855 Tage). Der Datensatz enthält insgesamt 10260 Einträge (855 Tage × 12 Produkte), was die Vollständigkeit der Daten über den gesamten Zeitraum bestätigt.
+
+Die 13 Spalten enthalten folgende Informationen:
+1) Datum: Kalenderdatum (liegt konsistent im ISO-Format YYYY-MM-DD vor)
+2) Wochentag: Wochentag (Montag bis Sonntag)
+3) KW_Jahr: Kalenderwoche und Jahr
+4) Feiertag: Kennzeichnung ob es sich um einen Feiertag handelt (0/1)
+5) Feiertag_Woche: Kennzeichnung ob die Woche einen Feiertag enthält (0/1)
+6) Brueckentag: Kennzeichnung ob es sich um einen Brückentag handelt (0/1)
+7) Artikel: Produktname
+8) ID: Produkt-ID
+9) Neulistung: Kennzeichnung ob es sich um eine Neulistung handelt (0/1)
+10) Planogramm_Position: Position im Planogramm
+11) Abverkauf: Verkaufte Menge
+12) Warenzugang: Wareneingang
+13) Bestand Tagesende: Endbestand am Tag
+
+[2] Produktanalyse und Statistiken
+Insgesamt werden 12 verschiedene Balea Duschprodukte erfasst:
+(1) Balea Dusche Sensitive 300ml (ID: 347427)
+- Ist_Neulistung: 0
+- durchschnittlicher Abverkauf: 1,658
+- durchschnittlicher Warenzugang: 1,684
+- durchschnittlicher Bestand Tagesende: 47,008
+- durchschnittliches Lieferintervall: 15,036
+(2) Balea Dusche Mandel-blüte Magnolie 300ml (ID: 874276)
+- Ist_Neulistung: 0
+- durchschnittlicher Abverkauf: 1,366
+- durchschnittlicher Warenzugang: 1,404
+- durchschnittlicher Bestand Tagesende: 38,132
+- durchschnittliches Lieferintervall: 17,146
+(3) Balea Dusche+Creme Buttermilk&Lem. 300ml (ID: 571423)
+- Ist_Neulistung: 0
+- durchschnittlicher Abverkauf: 1,186
+- durchschnittlicher Warenzugang: 1,207
+- durchschnittlicher Bestand Tagesende: 33,676
+- durchschnittliches Lieferintervall: 21,474
+(4) Balea Dusche+Creme Kokos&Vanille 300ml (ID: 447163)
+- Ist_Neulistung: 0
+- durchschnittlicher Abverkauf: 1,353
+- durchschnittlicher Warenzugang: 1,375
+- durchschnittlicher Bestand Tagesende: 31,483
+- durchschnittliches Lieferintervall: 18
+(5) Balea Dusche+Creme Milch+Honig 300ml (ID: 245346)
+- Ist_Neulistung: 0
+- durchschnittlicher Abverkauf: 1,033
+- durchschnittlicher Warenzugang: 1,039
+- durchschnittlicher Bestand Tagesende: 34,068
+- durchschnittliches Lieferintervall: 26,548
+(6) Balea Cremedusche Nice To Sea You 300ml (ID: 481172)
+- Ist_Neulistung: 1
+- durchschnittlicher Abverkauf: 0,878
+- durchschnittlicher Warenzugang: 0,926
+- durchschnittlicher Bestand Tagesende: 44,356
+- durchschnittliches Lieferintervall: 25,875
+(7) Balea Duschgel Big Dreams 300ml (ID: 3045352)
+- Ist_Neulistung: 1
+- durchschnittlicher Abverkauf: 1,156
+- durchschnittlicher Warenzugang: 1,179
+- durchschnittlicher Bestand Tagesende: 37,927
+- durchschnittliches Lieferintervall: 20,8
+(8) Balea Duschgel Coconut Cancun 300ml (ID: 3045229)
+- Ist_Neulistung: 1
+- durchschnittlicher Abverkauf: 1,858
+- durchschnittlicher Warenzugang: 1,881
+- durchschnittlicher Bestand Tagesende: 32,76
+- durchschnittliches Lieferintervall: 17,913
+(9) Balea Duschgel Hibiscus Havanna 300ml (ID: 3045338)
+- Ist_Neulistung: 1
+- durchschnittlicher Abverkauf: 1,579
+- durchschnittlicher Warenzugang: 1,6
+- durchschnittlicher Bestand Tagesende: 35,143
+- durchschnittliches Lieferintervall: 17,913
+(10) Balea Duschgel Mango Málaga 300ml (ID: 3045350)
+- Ist_Neulistung: 1
+- durchschnittlicher Abverkauf: 1,789
+- durchschnittlicher Warenzugang: 1,825
+- durchschnittlicher Bestand Tagesende: 34,006
+- durchschnittliches Lieferintervall: 17,333
+(11) Balea Verwöhndusche Lovely Fruits 300ml (ID: 3045340)
+- Ist_Neulistung: 1
+- durchschnittlicher Abverkauf: 0,881
+- durchschnittlicher Warenzugang: 0,926
+- durchschnittlicher Bestand Tagesende: 42,578
+- durchschnittliches Lieferintervall: 26,903
+(12) Balea Verwöhndusche Sweet Olive 300ml (ID: 2971502)
+- Ist_Neulistung: 1
+- durchschnittlicher Abverkauf: 0,882
+- durchschnittlicher Warenzugang: 0,926
+- durchschnittlicher Bestand Tagesende: 47,674
+- durchschnittliches Lieferintervall: 26,613
